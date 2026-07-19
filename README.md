@@ -1,3 +1,3 @@
 ## About Me :writing_hand:
 
-Hey there!!!, I'm Aakash Gavle, A Senior Multiplatform App Developer. 
+Senior Android Developer with 4 years of experience building scalable Android applications and system applications. Experienced in Kotlin, Jetpack Compose, Android Framework, MVVM, Clean Architecture, Coroutines, and performance optimization. Previously worked at Samsung and currently at Jaguar Land Rover.
